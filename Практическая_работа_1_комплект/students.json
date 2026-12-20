@@ -1,0 +1,80 @@
+[
+    {
+        "id": 1,
+        "surname": "Смирнова",
+        "first_name": "Анна",
+        "patronymic": "Игоревна",
+        "birth_date": "2005-04-12",
+        "address": "ул. Центральная, 5",
+        "phone": "+7-900-111-11-11",
+        "faculty": "Прикладная информатика",
+        "course": 3,
+        "group": "ПИ-31",
+        "average_grade": 4.8
+    },
+    {
+        "id": 2,
+        "surname": "Кузнецов",
+        "first_name": "Илья",
+        "patronymic": "Олегович",
+        "birth_date": "2004-09-03",
+        "address": "ул. Лесная, 8",
+        "phone": "+7-900-222-22-22",
+        "faculty": "Прикладная информатика",
+        "course": 3,
+        "group": "ПИ-31",
+        "average_grade": 4.2
+    },
+    {
+        "id": 3,
+        "surname": "Орлова",
+        "first_name": "Мария",
+        "patronymic": "Денисовна",
+        "birth_date": "2003-02-21",
+        "address": "ул. Мира, 14",
+        "phone": "+7-900-333-33-33",
+        "faculty": "Экономика",
+        "course": 2,
+        "group": "ЭК-21",
+        "average_grade": 3.9
+    },
+    {
+        "id": 4,
+        "surname": "Васильев",
+        "first_name": "Павел",
+        "patronymic": "Андреевич",
+        "birth_date": "2005-11-08",
+        "address": "ул. Садовая, 2",
+        "phone": "+7-900-444-44-44",
+        "faculty": "Экономика",
+        "course": 1,
+        "group": "ЭК-11",
+        "average_grade": 4.5
+    },
+    {
+        "id": 5,
+        "surname": "Морозова",
+        "first_name": "Елена",
+        "patronymic": "Павловна",
+        "birth_date": "2002-07-17",
+        "address": "ул. Новая, 10",
+        "phone": "+7-900-555-55-55",
+        "faculty": "Информационные системы",
+        "course": 4,
+        "group": "ИС-41",
+        "average_grade": 4.6
+    },
+    {
+        "id": 6,
+        "surname": "Федоров",
+        "first_name": "Максим",
+        "patronymic": "Романович",
+        "birth_date": "2006-01-30",
+        "address": "ул. Полевая, 7",
+        "phone": "+7-900-666-66-66",
+        "faculty": "Прикладная информатика",
+        "course": 1,
+        "group": "ПИ-11",
+        "average_grade": 3.7
+    }
+]
